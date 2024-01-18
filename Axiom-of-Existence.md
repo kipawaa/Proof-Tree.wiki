@@ -11,5 +11,7 @@ There is no proof, as this is an Axiom
 ## Applications
 
 ## Links
+### Dependencies
+### Dependents
 
 ## Sources
