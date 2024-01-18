@@ -1,5 +1,5 @@
 ## Statement
-There exists a set which has no elements.
+There exists a set which has no elements, denoted $\emptyset$.
 
 ## Explanation
 
