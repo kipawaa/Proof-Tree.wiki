@@ -12,5 +12,6 @@ If every element of $X$ is an element of $Y$, and every element of $Y$ is an ele
 ## Links
 ### Dependents
 ### Dependencies
+- [[Uniqueness of Empty Set]]
 
 ## Sources
