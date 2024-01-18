@@ -18,5 +18,6 @@ Notice that $A$ and $B$ possess the same elements, and hence by the [[Axiom of E
 - [[Axiom of Existence]]
 - [[Axiom of Extensionality]]
 ### Dependents
+- [[Empty Set]]
 
 ## Sources
