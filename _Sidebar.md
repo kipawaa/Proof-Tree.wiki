@@ -1,4 +1,5 @@
 - [[Home Page|Home]]
+- [[Upcoming Features]]
+- [[Contributing]]
 - [[About]]
 - [[Contact]]
-- [[Contributing]]
