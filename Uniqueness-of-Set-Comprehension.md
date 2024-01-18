@@ -1,5 +1,5 @@
 ## Statement
-For every set $A$ and property $P$ there is a unique set $B$ such that $x \in B$ iff $x \in A$ and $P(x)$.
+For every set $A$ and property $P$ there is a *unique* set $B$ such that $x \in B$ iff $x \in A$ and $P(x)$.
 
 ## Explanation
 
