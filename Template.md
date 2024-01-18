@@ -1,13 +1,13 @@
-# Statement
+## Statement
 
-# Explanation
+## Explanation
 
-# Proof(s)
+## Proof(s)
 
-# History
+## History
 
-# Applications
+## Applications
 
-# Links
+## Links
 
-# Sources
+## Sources
