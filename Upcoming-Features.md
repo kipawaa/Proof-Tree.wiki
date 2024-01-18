@@ -6,3 +6,5 @@ Near-Future:
 
 Upcoming:
 - Visual Representation of the Entire Wiki
+- Automatic Cycle-Detection
+- Automatic root-detection
