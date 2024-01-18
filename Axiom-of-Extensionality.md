@@ -14,6 +14,7 @@ If every element of $X$ is an element of $Y$, and every element of $Y$ is an ele
 ### Dependents
 - [[Uniqueness of Empty Set]]
 - [[Uniqueness of Pairing]]
+- [[Uniqueness of Union]]
 
 ## Sources
 - Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096
