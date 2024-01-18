@@ -1,6 +1,6 @@
 Near-Future:
 - More Pages
-- Identification of Subfields of Pages
+- Identification of Subfields of Pages (eg. Algebra, Analysis etc.)
 - Automatic Creation of Links in Linked Pages
 - Better Footer
 
