@@ -1,3 +1,4 @@
 - [[Home Page|Home]]
-- [[About|About]]
-- [[Contact|Contact]]
+- [[About]]
+- [[Contact]]
+- [[Contributing]]
