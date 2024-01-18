@@ -1,3 +1,6 @@
 In order to contribute, please use the usual github channels (pull request).
 
 When contributing, first copy the template from the [[template]] article, and fill in the information for the article you would like to create. Don't forget to add links to your article in any of its dependencies, and to add it to the list of other articles' dependencies if it is filling in a gap.
+
+Contributions will not be accepted without appropriate sources, and correctly updated links.
+It goes without saying that any contributions should include only accurate and verifiable information.
