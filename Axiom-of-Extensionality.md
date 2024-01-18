@@ -1,0 +1,1 @@
+If every element of $X$ is an element of $Y$, and every element of $Y$ is an element of $X$, then $X=Y$.
