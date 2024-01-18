@@ -14,5 +14,6 @@ There is no proof, as this is an Axiom
 ### Dependencies
 ### Dependents
 - [[Uniqueness of Empty Set]]
+- [[Empty Set]]
 
 ## Sources
