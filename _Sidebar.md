@@ -1,3 +1,3 @@
-- [[Home Page|wiki]]
+- [[Home Page|Proof Tree]]
 - [[About|about]]
 - [[Contact|Contact]]
