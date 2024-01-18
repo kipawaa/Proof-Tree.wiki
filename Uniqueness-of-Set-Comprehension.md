@@ -4,8 +4,9 @@ For every set $A$ and property $P$ there is a unique set $B$ such that $x \in B$
 ## Explanation
 
 ## Proof(s)
-Suppose there exist two such sets, $B$ and $B'$.\\
-Notice that by their definitions, $B$ and $B'$ contain precisely the same elements.
+By the [[Axiom Schema of Comprehension]] we have that there exists a set $B$ such that $x \in B$ iff $x \in A$ and $P(x)$.\
+Suppose there exist two such sets, $B$ and $B'$.\
+Notice that by their definitions, $B$ and $B'$ contain precisely the same elements.\
 Hence by the [[Axiom of Extensionality]] we have that $B = B'$, as wanted.
 
 ## History
