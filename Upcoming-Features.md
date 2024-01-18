@@ -5,4 +5,3 @@ Near-Future:
 
 Upcoming:
 - Visual Representation of the Entire Wiki
-- 
