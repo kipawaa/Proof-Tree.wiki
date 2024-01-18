@@ -1,3 +1,3 @@
 - [[Home Page|Home]]
-- [[About|about]]
+- [[About|About]]
 - [[Contact|Contact]]
