@@ -3,7 +3,7 @@ There exists a set which has no elements.
 
 ## Explanation
 
-## Proofs
+## Proof(s)
 There is no proof, as this is an Axiom
 
 ## History
