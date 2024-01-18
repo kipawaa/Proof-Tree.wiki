@@ -1,3 +1,3 @@
-- [Home Page](https://github.com/kipawaa/Proof-Tree/wiki)
-- [About](https://github.com/kipawaa/Proof-Tree/wiki/about)
-- [Contact](https://github.com/kipawaa/Proof-Tree/wiki/Contact)
+- [[Home Page|wiki]]
+- [[About|about]]
+- [[Contact|Contact]]
