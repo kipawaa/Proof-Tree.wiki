@@ -13,5 +13,6 @@ There is no proof, as this is an Axiom
 ## Links
 ### Dependencies
 ### Dependents
+- [[Uniqueness of Empty Set]]
 
 ## Sources
