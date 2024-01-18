@@ -1,5 +1,5 @@
 ## Statement
-For any $A$ and $B$, there is a unique set $C$ such that $x \in C$ iff $x = A$ or $x = B$.
+For any $A$ and $B$, there is a set $C$ such that $x \in C$ iff $x = A$ or $x = B$.
 
 ## Explanation
 
