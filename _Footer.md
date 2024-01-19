@@ -1,2 +1,1 @@
-Proof-Tree!
-- [Home Page](https://github.com/kipawaa/Proof-Tree/wiki)
+If you notice an issue with this article or have something to add, you are welcome to request a change, or to open a [discussion post](https://github.com/kipawaa/Proof-Tree/discussions) with details about your change. You can visit the [[[Contributing]] page of the wiki to find out more.
