@@ -1,0 +1,15 @@
+## Statement
+$A$ is a *subset* of $B$ iff for all $x$, if $x \in A$ then $x \in B$.
+
+## Explanation
+
+## Proof(s)
+
+## History
+
+## Applications
+
+## Links
+
+## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096
