@@ -1,5 +1,5 @@
 ## Statement
-Let $P(x)$ be a property of $x$. For any set $A$, there is a set $B$ such that $x \in B$ iff $x \in A$ and $P(x)$.
+Let $P(x)$ be a property of $x$. For any set $A$, there is a set $B$ such that $x \in B$ iff $x \in A$ and $P(x)$. We denote this set $B = \\{x \in A \mid P(x)\\}$.
 
 ## Explanation
 
