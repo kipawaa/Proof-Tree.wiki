@@ -1,5 +1,5 @@
 ## Statement
-$A$ is a *subset* of $B$ iff for all $x$, if $x \in A$ then $x \in B$.
+$A$ is a *subset* of $B$, written $A \subseteq B$, iff for all $x$, if $x \in A$ then $x \in B$.
 
 ## Explanation
 
