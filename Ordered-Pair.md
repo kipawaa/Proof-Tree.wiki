@@ -12,6 +12,7 @@ The *ordered pair* (x, y) is defined to be the set $\\{\\{x\\}, \\{x, y\\}\\}$.
 ## Links
 ### Dependencies
 ### Dependents
+- [[Equality of Ordered Pairs]]
 - [[Relation]]
 - [[Domain of a Relation is a Set]]
 
