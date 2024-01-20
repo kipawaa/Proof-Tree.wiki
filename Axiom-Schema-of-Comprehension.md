@@ -13,6 +13,7 @@ Let $P(x)$ be a property of $x$. For any set $A$, there is a set $B$ such that $
 ### Dependencies
 ### Dependents
 - [[Domain of a Relation is a Set]]
+- [[Uniqueness of Set Comprehension]]
 
 ## Sources
 - Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096
