@@ -16,6 +16,7 @@ Hence by the [[Axiom of Extensionality]] we have that $P = P'$, a wanted.
 ## Links
 ### Dependencies
 - [[Axiom of Power Set]]
+- [[Axiom of Extensionality]]
 ### Dependents
 
 ## Sources
