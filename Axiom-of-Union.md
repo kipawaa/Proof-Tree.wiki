@@ -1,5 +1,5 @@
 ## Statement
-For any set $S$ there exists a set $U$ such that $x \in U$ iff $x \in A$ for some $A \in S$. $U$ can be written as $\cup S$.
+For any set $S$ there exists a set $U = \cup S$ such that $x \in U$ iff $x \in A$ for some $A \in S$.
 
 ## Explanation
 
