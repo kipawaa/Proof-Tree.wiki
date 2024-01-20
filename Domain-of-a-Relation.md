@@ -1,5 +1,5 @@
 ## Statement
-The *domain* of a [[Relation]] $R$ is defined as $\textnormal{dom}\, R = \\{x \mid \exists y$ for which $(x,y) \in R\\}$
+The *domain* of a [[Relation]] $R$ is defined as $\textnormal{dom}\\, R = \\{x \mid \exists y$ for which $(x,y) \in R\\}$
 
 ## Explanation
 
