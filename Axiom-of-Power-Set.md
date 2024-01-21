@@ -12,7 +12,7 @@ For any set $S$, there exists a set $P$ such that $X \in P$ iff $X \subseteq S$.
 ## Links
 ### Dependencies
 ### Dependents
-- [[Uniqueness of Power Set]]
+- [[Uniqueness of Power Set.md]]
 
 ## Sources
 Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

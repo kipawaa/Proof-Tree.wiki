@@ -13,8 +13,7 @@ There is no proof, as this is an Axiom
 ## Links
 ### Dependencies
 ### Dependents
-- [[Uniqueness of Empty Set]]
-- [[Empty Set]]
+- [[Uniqueness of Empty Set.md]]
 
 ## Sources
 - Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

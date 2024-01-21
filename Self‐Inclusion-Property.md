@@ -5,7 +5,7 @@ Every set is a subset of itself, i.e. for any set $A, A \subseteq A$.
 
 ## Proof(s)
 By definition of $A$, forall $x$, if $x \in A$ then $x \in A$.\
-Hence by definition of [[subset]], $A \subseteq A$.
+Hence by definition of [[Subset]], $A \subseteq A$.
 
 ## History
 
