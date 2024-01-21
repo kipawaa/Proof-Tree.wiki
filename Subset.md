@@ -12,7 +12,7 @@ $A$ is a *subset* of $B$, written $A \subseteq B$, iff for all $x$, if $x \in A$
 ## Links
 ### Dependencies
 ### Dependents
-- [[Self‐Inclusion Property.md]]
+- [[Self‐Inclusion Property]]
 
 ## Sources
 - Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096
