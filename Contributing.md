@@ -6,7 +6,9 @@ There are multiple ways to contribute:
 
 ## Reminders for Contributing
 ### Creating a New Article
-When contributing a new article, first copy the template from the [[template]] article, and fill in the information for the article you would like to create. 
+When contributing a new article, first copy the template from the [[template]] article, and fill in the information for the article you would like to create.\
+Do not delete any sections.
+All articles should retain each of the sections provided in the template file, even if they're left empty.\
 Currently, all articles *must be written in markdown*.
 This is so that the scripts used to update links between pages run appropriately.
 The scripts will eventually be updated to work with other page types, but as of now are not prepared for this.
