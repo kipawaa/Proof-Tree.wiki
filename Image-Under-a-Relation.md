@@ -14,3 +14,4 @@ The *image* of a set $A$ under a [[Relation]] $R$ is a [[Subset]] of the [[Range
 ### Dependents
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096
