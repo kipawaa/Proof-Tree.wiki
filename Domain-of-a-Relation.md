@@ -14,6 +14,8 @@ The *domain* of a [[Relation]] $R$ is defined as $\textnormal{dom}\\, R = \\{x \
 - [[Relation]]
 ### Dependents
 - [[Domain of a Relation is a Set]]
+- [[Inverse Image of a Relation]]
+- [[Field of a Relation]]
 
 ## Sources
 - Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096
