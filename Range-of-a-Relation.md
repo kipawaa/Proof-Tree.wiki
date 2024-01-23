@@ -1,5 +1,5 @@
 ## Statement
-The *range* of a [[Relation]] $R$ is defined as $\textnormal{dom}\\, R = \\{y \mid \exists x$ for which $(x,y) \in R\\}$
+The *range* of a [[Relation]] $R$ is defined as $\textnormal{ran}\\, R = \\{y \mid \exists x$ for which $(x,y) \in R\\}$
 
 ## Explanation
 
