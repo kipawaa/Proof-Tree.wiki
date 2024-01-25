@@ -14,8 +14,8 @@ This is so that the scripts used to update links between pages run appropriately
 The scripts will eventually be updated to work with other page types, but as of now are not prepared for this.
 
 ### Linking Existing Articles
-When linking other articles from the wiki, be sure to use the relative path notation (`[[Article Name]]` in markdown).
-Each linked article should be linked directly by its name; do not use links where the text is different from the title of the linked article (i.e. no links of the form `[[Link Text|Article Name]]`).
+When linking other articles from the wiki, be sure to use the relative path notation (`[[Article Name]]` or `[[Text|Article Name]]` in markdown).
+~Each linked article should be linked directly by its name; do not use links where the text is different from the title of the linked article (i.e. no links of the form `[[Link Text|Article Name]]`).~
 This is to ensure that the script that is run to update links throughout the wiki runs properly.
 
 ### Linking Missing Articles
