@@ -1,5 +1,7 @@
 - [[Home Page|Home]]
+- [[Roots]]
 - [[Upcoming Features]]
 - [[Contributing]]
+- [[Missing Articles]]
 - [[About]]
 - [[Contact]]
