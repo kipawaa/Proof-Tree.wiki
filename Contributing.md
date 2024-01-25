@@ -18,7 +18,7 @@ When linking other articles from the wiki, be sure to use the relative path nota
 ~Each linked article should be linked directly by its name; do not use links where the text is different from the title of the linked article (i.e. no links of the form `[[Link Text|Article Name]]`).~
 This is to ensure that the script that is run to update links throughout the wiki runs properly.
 
-### Linking Missing Articles
+### Linking [[Missing Articles]]
 If an article you *would* link is missing, ***please link it anyways***. This helps to determine which articles need to be created, where gaps are, and reduces the difficulty of linking articles after that article is eventually created. If you find yourself needing to do this, please link the missing article in the same way you would if the article existed (following the guidelines set out in the previous section). Be sure to name the article following the convention set on this wiki (picking a concise yet descriptive name, with major words beginning with uppercase letters, and words such as "and" and "to" etc. lowercase). If you're unsure about naming, read the titles of other articles for reference and choose as best you can (we can always make a quick edit to your contribution before accepting it to the wiki if necessary. We appreciate contributions even if they're not perfect!).
 
 ### Sources
