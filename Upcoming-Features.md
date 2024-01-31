@@ -1,10 +1,1 @@
-Near-Future:
-- [ ] More Pages
-- [ ] Identification of Subfields of Pages (eg. Algebra, Analysis etc.)
-- [x] Automatic Creation of Links in Linked Pages
-- [ ] Better Footer
-- [ ] Automatic root-detection
-
-Upcoming:
-- [ ] Visual Representation of the Entire Wiki
-- [ ] Automatic Cycle-Detection
+This page is effectively a placeholder, since all upcoming features etc are added to the [[Projects|https://github.com/users/kipawaa/projects/1/views/1]] tab of this repository. Go check out future content there!
