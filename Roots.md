@@ -3,3 +3,12 @@ Root articles are those with no dependencies, i.e. the foundations of modern mat
 This article contains a list of all root articles.
 
 ## Root Articles
+- [[Axiom of Existence]]
+- [[Empty Set]]
+- [[Axiom of Extensionality]]
+- [[Axiom Schema of Comprehension]]
+- [[Subset]]
+- [[Ordered Pair]]
+- [[Axiom of Power Set]]
+- [[Axiom of Union]]
+- [[Axiom of Pairing]]

@@ -12,8 +12,8 @@ The *inverse image* of a set $B$ under a [[Relation]] $R$ is a [[Subset]] of the
 ## Links
 ### Dependencies
 - [[Subset]]
-- [[Relation]]
 - [[Domain of a Relation]]
+- [[Relation]]
 ### Dependents
 
 ## Sources
