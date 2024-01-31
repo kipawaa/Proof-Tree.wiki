@@ -11,6 +11,7 @@ There exists an [[Inductive Set]]
 
 ## Links
 ### Dependencies
+- [[Inductive Set]]
 ### Dependents
 
 ## Sources
