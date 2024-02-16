@@ -5,3 +5,7 @@ __pycache__
 
 # Vim
 *.swp
+
+# makefile
+makefile
+Makefile
