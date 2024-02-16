@@ -19,6 +19,9 @@ A set $R$ is *relation* iff the elements of $R$ are exclusively [[Ordered Pair]]
 - [[Inverse Image of a Relation]]
 - [[Range of a Relation]]
 - [[Range of a Relation is a Set]]
+- [[Symmetric Relation]]
+- [[Transitive Relation]]
+- [[Reflexive Relation]]
 
 ## Sources
 - Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096
