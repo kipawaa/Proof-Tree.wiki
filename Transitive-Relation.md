@@ -13,5 +13,6 @@ A [[Relation]] $R$ is *transitive* in a set $A$ iff $(a, b) \in R, (b, c) \in R 
 ### Dependencies
 - [[Relation]]
 ### Dependents
+- [[Equivalence Relation]]
 
 ## Sources

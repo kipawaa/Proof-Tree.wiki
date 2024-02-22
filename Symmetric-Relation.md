@@ -14,5 +14,6 @@ This effectively means that a [[Relation]] is symmetric in a set if the order of
 ### Dependencies
 - [[Relation]]
 ### Dependents
+- [[Equivalence Relation]]
 
 ## Sources

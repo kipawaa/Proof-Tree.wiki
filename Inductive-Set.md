@@ -11,8 +11,8 @@ A set $I$ is *inductive* iff $0 \in I$ and $x \in I \implies S(x) \in I$, i.e. i
 
 ## Links
 ### Dependencies
-- [[Empty Set]]
 - [[Successor]]
+- [[Empty Set]]
 ### Dependents
 - [[Axiom of Infinity]]
 
