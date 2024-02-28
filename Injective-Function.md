@@ -12,9 +12,9 @@ This means that each element in the [[Domain|Domain of a Relation]] gets mapped 
 
 ## Links
 ### Dependencies
-- [[Domain of a Relation]]
 - [[Function]]
 - [[Range of a Relation]]
+- [[Domain of a Relation]]
 ### Dependents
 - [[Bijection]]
 
