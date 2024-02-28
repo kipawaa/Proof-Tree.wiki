@@ -1,5 +1,5 @@
 ## Statement
-The *successor* of a set $X$ is the set $S(X) = X \cup \{X\}$.
+The *successor* of a set $X$ is the set $S(X) = X \cup \\{X\\}$.
 
 ## Explanation
 
