@@ -1,5 +1,5 @@
 ## Statement
-A set $I$ is *inductive* iff $0 \in I$ and $x \in I \implies S(x) \in I$, i.e. if it contains the [[Empty Set]] and the [[Successor]] of any element is also in the set.
+A set $I$ is *inductive* iff $\emptyset \in I$ and $x \in I \implies S(x) \in I$, i.e. if it contains the [[Empty Set]] and the [[Successor]] of any element is also in the set.
 
 ## Explanation
 
