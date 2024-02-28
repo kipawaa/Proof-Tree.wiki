@@ -21,10 +21,10 @@ Hence $\textnormal{dom}\\, R$ is a set, as wanted.
 ### Dependencies
 - [[Relation]]
 - [[Axiom of Union]]
-- [[Axiom of Extensionality]]
-- [[Axiom Schema of Comprehension]]
 - [[Ordered Pair]]
 - [[Domain of a Relation]]
+- [[Axiom of Extensionality]]
+- [[Axiom Schema of Comprehension]]
 ### Dependents
 
 ## Sources

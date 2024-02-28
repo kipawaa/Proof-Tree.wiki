@@ -7,6 +7,7 @@ This article contains a list of all root articles.
 - [[Empty Set]]
 - [[Axiom of Extensionality]]
 - [[Axiom Schema of Comprehension]]
+- [[Successor]]
 - [[Subset]]
 - [[Ordered Pair]]
 - [[Axiom of Power Set]]

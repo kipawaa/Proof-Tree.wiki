@@ -4,4 +4,3 @@ The list below contains all such articles.
 
 ## List of Missing Articles
 - [[Disjoint Sets]]
-- [[Inductive Set]]

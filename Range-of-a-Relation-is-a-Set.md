@@ -21,10 +21,10 @@ Hence $\textnormal{ran}\\, R$ is a set, as wanted.
 ### Dependencies
 - [[Relation]]
 - [[Axiom of Union]]
+- [[Ordered Pair]]
 - [[Axiom of Extensionality]]
 - [[Axiom Schema of Comprehension]]
 - [[Range of a Relation]]
-- [[Ordered Pair]]
 ### Dependents
 
 ## Sources

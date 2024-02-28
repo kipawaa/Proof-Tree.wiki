@@ -12,5 +12,6 @@ The *successor* of a set $X$ is the set $S(X) = X \cup \\{X\\}$.
 ## Links
 ### Dependencies
 ### Dependents
+- [[Inductive Set]]
 
 ## Sources
