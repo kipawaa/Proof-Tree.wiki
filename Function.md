@@ -14,5 +14,8 @@ Effectively, a function is a set of [Ordered Pairs|Ordered Pair] for which input
 ### Dependencies
 - [[Relation]]
 ### Dependents
+- [[Bijection]]
+- [[Injective Function]]
+- [[Surjective Function]]
 
 ## Sources
