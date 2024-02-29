@@ -5,6 +5,7 @@ This article contains a list of all root articles.
 ## Root Articles
 - [[Axiom of Existence]]
 - [[Empty Set]]
+- [[Group]]
 - [[Axiom of Extensionality]]
 - [[Axiom Schema of Comprehension]]
 - [[Successor]]
