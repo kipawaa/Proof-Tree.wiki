@@ -11,8 +11,8 @@ A [[Function]] $f$ is a *bijection* if it is [[Injective|Injective Function]] an
 
 ## Links
 ### Dependencies
-- [[Function]]
 - [[Injective Function]]
+- [[Function]]
 - [[Surjective Function]]
 ### Dependents
 - [[Countable]]

@@ -3,4 +3,3 @@ Missing articles are those that are linked by other articles but do not yet exis
 The list below contains all such articles.
 
 ## List of Missing Articles
-- [[Disjoint Sets]]

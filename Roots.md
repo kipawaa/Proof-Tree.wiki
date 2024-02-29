@@ -9,6 +9,7 @@ This article contains a list of all root articles.
 - [[Axiom Schema of Comprehension]]
 - [[Successor]]
 - [[Subset]]
+- [[Intersection]]
 - [[Ordered Pair]]
 - [[Axiom of Power Set]]
 - [[Axiom of Union]]
