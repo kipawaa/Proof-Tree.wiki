@@ -4,6 +4,7 @@ This article contains a list of all root articles.
 
 ## Root Articles
 - [[Axiom of Existence]]
+- [[Cardinal Numbers]]
 - [[Empty Set]]
 - [[Group]]
 - [[Axiom of Extensionality]]

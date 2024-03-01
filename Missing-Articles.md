@@ -3,3 +3,5 @@ Missing articles are those that are linked by other articles but do not yet exis
 The list below contains all such articles.
 
 ## List of Missing Articles
+- [[Equality of Cardinal Numbers is Reflexive]] links [[Cardinal Number]]
+- [[Ordering of Cardinal Numbers]] links [[Ordering]]

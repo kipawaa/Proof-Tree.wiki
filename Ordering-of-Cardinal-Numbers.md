@@ -1,0 +1,21 @@
+## Statement
+The standard [[Ordering]] of the [[Cardinal Numbers]] is given by $\lvert X \rvert \leq \lvert Y \rvert$ iff there exists an [[Injective Function]] $f : X \to Y$.
+
+This induces a strict [[Ordering]] of the [[Cardinal Numbers]] given by $\lvert X \rvert < \lvert Y \rvert$ iff $\lvert X \rvert \leq \lvert Y \rvert$ and $\lvert X \rvert \neq \lvert Y \rvert$.
+
+## Explanation
+
+## Proof(s)
+
+## History
+
+## Applications
+
+## Links
+### Dependencies
+- [[Injective Function]]
+- [[Cardinal Numbers]]
+- [[Ordering]]
+### Dependents
+
+## Sources
