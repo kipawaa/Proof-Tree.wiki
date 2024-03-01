@@ -17,5 +17,6 @@ A *group* is a set $G$ with an operation $\cdot$ such that the following propert
 ### Dependencies
 ### Dependents
 - [[Group Identity Is Unique]]
+- [[Order in a Group]]
 
 ## Sources
