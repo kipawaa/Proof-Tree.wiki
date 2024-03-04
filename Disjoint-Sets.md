@@ -14,5 +14,6 @@ Sets $A$ and $B$ are *disjoint* iff their [[Intersection]] is the [[Empty Set]],
 - [[Empty Set]]
 - [[Intersection]]
 ### Dependents
+- [[Addition of Cardinals Preserves Ordering]]
 
 ## Sources

@@ -45,8 +45,8 @@ Hence $\mathbb{Z}$ is countable, as wanted.
 
 ## Links
 ### Dependencies
-- [[Integers]]
 - [[Countable]]
+- [[Integers]]
 ### Dependents
 
 ## Sources
