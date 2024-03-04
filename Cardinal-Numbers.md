@@ -1,5 +1,5 @@
 ## Statement
-A number $\kappa$ is a *cardinal number* if it represents the number of elements of a set. We write $\kappa = \lvert A \rvert$.
+A number $\kappa$ is a *cardinal number* if it represents the [[Cardinality]] of a set, i.e. $\kappa = \lvert A \rvert$.
 
 ## Explanation
 
