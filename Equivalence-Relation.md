@@ -13,10 +13,10 @@ These are the conditions we require for equality, and we want this preserved whe
 
 ## Links
 ### Dependencies
-- [[Relation]]
+- [[Symmetric Relation]]
 - [[Reflexive Relation]]
 - [[Transitive Relation]]
-- [[Symmetric Relation]]
+- [[Relation]]
 ### Dependents
 
 ## Sources

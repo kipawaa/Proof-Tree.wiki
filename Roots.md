@@ -4,15 +4,16 @@ This article contains a list of all root articles.
 
 ## Root Articles
 - [[Axiom of Existence]]
-- [[Cardinal Numbers]]
 - [[Empty Set]]
 - [[Group]]
 - [[Axiom of Extensionality]]
 - [[Axiom Schema of Comprehension]]
 - [[Successor]]
 - [[Subset]]
+- [[Equal Cardinality]]
 - [[Intersection]]
 - [[Ordered Pair]]
 - [[Axiom of Power Set]]
+- [[Cardinality]]
 - [[Axiom of Union]]
 - [[Axiom of Pairing]]

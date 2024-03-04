@@ -11,10 +11,12 @@ A number $\kappa$ is a *cardinal number* if it represents the [[Cardinality]] of
 
 ## Links
 ### Dependencies
+- [[Cardinality]]
 ### Dependents
 - [[Multiplication of Cardinal Numbers]]
 - [[Addition of Cardinal Numbers]]
 - [[Equality of Cardinal Numbers]]
 - [[Ordering of Cardinal Numbers]]
+- [[Addition of Cardinals is non Decreasing]]
 
 ## Sources
