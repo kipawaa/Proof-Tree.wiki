@@ -18,5 +18,6 @@ A number $\kappa$ is a *cardinal number* if it represents the [[Cardinality]] of
 - [[Equality of Cardinal Numbers]]
 - [[Ordering of Cardinal Numbers]]
 - [[Addition of Cardinals is non Decreasing]]
+- [[Exponentiation of Cardinal Numbers]]
 
 ## Sources

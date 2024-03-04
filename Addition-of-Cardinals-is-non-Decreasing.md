@@ -17,9 +17,9 @@ This gives that $\kappa \leq \kappa + \lambda$, as wanted.
 ## Links
 ### Dependencies
 - [[Cardinal Numbers]]
-- [[Ordering of Cardinal Numbers]]
-- [[Injective Function]]
 - [[Function]]
+- [[Injective Function]]
+- [[Ordering of Cardinal Numbers]]
 ### Dependents
 
 ## Sources
