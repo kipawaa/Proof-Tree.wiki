@@ -1,6 +1,8 @@
 ## Statement
 A number $\kappa$ is a *cardinal number* if it represents the [[Cardinality]] of a set, i.e. $\kappa = \lvert A \rvert$.
 
+We typically take representatives of cardinality from the [[Natural Numbers]] for finite sets, with $\aleph_0$ for the cardinality of the [[Natural Numbers]] and countable sets, $\aleph_1$ for the [[Real Numbers]], etc.
+
 ## Explanation
 
 ## Proof(s)
@@ -12,6 +14,8 @@ A number $\kappa$ is a *cardinal number* if it represents the [[Cardinality]] of
 ## Links
 ### Dependencies
 - [[Cardinality]]
+- [[Natural Numbers]]
+- [[Real Numbers]]
 ### Dependents
 - [[Multiplication of Cardinal Numbers]]
 - [[Addition of Cardinal Numbers]]

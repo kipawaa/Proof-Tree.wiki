@@ -24,5 +24,8 @@ Alternatively, it is argued that 0 should be included to provide a convenient di
 - [[Axiom of Infinity]]
 ### Dependents
 - [[Integers]]
+- [[Cardinal Numbers]]
+- [[Countable]]
+- [[Finite]]
 
 ## Sources

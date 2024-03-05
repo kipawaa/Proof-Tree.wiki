@@ -12,8 +12,8 @@ The *image* of a set $A$ under a [[Relation]] $R$ is a [[Subset]] of the [[Range
 ## Links
 ### Dependencies
 - [[Range of a Relation]]
-- [[Subset]]
 - [[Relation]]
+- [[Subset]]
 ### Dependents
 
 ## Sources

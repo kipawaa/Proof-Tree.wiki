@@ -13,5 +13,7 @@ The *cardinality* of a set $A$, denoted $\lvert A \rvert$, represents the number
 ### Dependencies
 ### Dependents
 - [[Cardinal Numbers]]
+- [[Countable]]
+- [[Finite]]
 
 ## Sources
