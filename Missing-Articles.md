@@ -4,5 +4,6 @@ The list below contains all such articles.
 
 ## List of Missing Articles
 - [[Cardinal Numbers]] links [[Real Numbers]]
-- [[Equality of Cardinal Numbers is Reflexive]] links [[Cardinal Number]]
+- [[Comparable]] links [[Partial Order]]
+- [[Linear Order]] links [[Partial Order]]
 - [[Ordering of Cardinal Numbers]] links [[Ordering]]

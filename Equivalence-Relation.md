@@ -14,9 +14,9 @@ These are the conditions we require for equality, and we want this preserved whe
 ## Links
 ### Dependencies
 - [[Transitive Relation]]
-- [[Symmetric Relation]]
-- [[Relation]]
 - [[Reflexive Relation]]
+- [[Relation]]
+- [[Symmetric Relation]]
 ### Dependents
 
 ## Sources

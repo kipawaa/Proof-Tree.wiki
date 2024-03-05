@@ -1,5 +1,5 @@
 ## Statement
-If $\lvert X \rvert$ is a [[Cardinal Number]] then $\lvert X \rvert = \lvert X \rvert$.
+If $\lvert X \rvert$ is a [[Cardinal Number|Cardinal Numbers]] then $\lvert X \rvert = \lvert X \rvert$.
 
 ## Explanation
 
@@ -11,7 +11,7 @@ If $\lvert X \rvert$ is a [[Cardinal Number]] then $\lvert X \rvert = \lvert X \
 
 ## Links
 ### Dependencies
-- [[Cardinal Number]]
+- [[Cardinal Numbers]]
 ### Dependents
 
 ## Sources

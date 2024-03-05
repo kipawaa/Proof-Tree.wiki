@@ -13,8 +13,8 @@ We typically take representatives of cardinality from the [[Natural Numbers]] fo
 
 ## Links
 ### Dependencies
-- [[Cardinality]]
 - [[Natural Numbers]]
+- [[Cardinality]]
 - [[Real Numbers]]
 ### Dependents
 - [[Multiplication of Cardinal Numbers]]
@@ -23,5 +23,6 @@ We typically take representatives of cardinality from the [[Natural Numbers]] fo
 - [[Ordering of Cardinal Numbers]]
 - [[Addition of Cardinals is non Decreasing]]
 - [[Exponentiation of Cardinal Numbers]]
+- [[Equality of Cardinal Numbers is Reflexive]]
 
 ## Sources

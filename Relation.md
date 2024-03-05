@@ -24,6 +24,10 @@ A set $R$ is *relation* iff the elements of $R$ are exclusively [[Ordered Pair]]
 - [[Reflexive Relation]]
 - [[Equivalence Relation]]
 - [[Function]]
+- [[Partial Ordering]]
+- [[Asymmetric Relation]]
+- [[Anti Symmetric Relation]]
+- [[Strict Ordering]]
 
 ## Sources
 - Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

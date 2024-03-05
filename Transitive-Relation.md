@@ -14,5 +14,7 @@ A [[Relation]] $R$ is *transitive* in a set $A$ iff $(a, b) \in R, (b, c) \in R 
 - [[Relation]]
 ### Dependents
 - [[Equivalence Relation]]
+- [[Partial Ordering]]
+- [[Strict Ordering]]
 
 ## Sources
