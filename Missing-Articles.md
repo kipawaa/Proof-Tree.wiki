@@ -4,6 +4,3 @@ The list below contains all such articles.
 
 ## List of Missing Articles
 - [[Cardinal Numbers]] links [[Real Numbers]]
-- [[Comparable]] links [[Partial Order]]
-- [[Linear Order]] links [[Partial Order]]
-- [[Ordering of Cardinal Numbers]] links [[Ordering]]

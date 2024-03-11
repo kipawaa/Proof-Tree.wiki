@@ -8,6 +8,7 @@ This article contains a list of all root articles.
 - [[Group]]
 - [[Axiom of Extensionality]]
 - [[Axiom Schema of Comprehension]]
+- [[Least Element]]
 - [[Successor]]
 - [[Subset]]
 - [[Equal Cardinality]]
@@ -16,4 +17,5 @@ This article contains a list of all root articles.
 - [[Axiom of Power Set]]
 - [[Cardinality]]
 - [[Axiom of Union]]
+- [[Ordinal Numbers]]
 - [[Axiom of Pairing]]

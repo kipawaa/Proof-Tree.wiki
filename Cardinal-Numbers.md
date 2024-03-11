@@ -13,8 +13,8 @@ We typically take representatives of cardinality from the [[Natural Numbers]] fo
 
 ## Links
 ### Dependencies
-- [[Natural Numbers]]
 - [[Cardinality]]
+- [[Natural Numbers]]
 - [[Real Numbers]]
 ### Dependents
 - [[Multiplication of Cardinal Numbers]]

@@ -11,9 +11,10 @@ A *strict ordering* on a set $A$ is a [[Relation]] that is [[Asymmetric|Asymmetr
 
 ## Links
 ### Dependencies
+- [[Transitive Relation]]
 - [[Relation]]
 - [[Asymmetric Relation]]
-- [[Transitive Relation]]
 ### Dependents
 
-## Sources
+# Sources
+- [[Strictly Ordered Set]]

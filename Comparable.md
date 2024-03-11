@@ -1,5 +1,5 @@
 ## Statement
-Given an [[Order|Partial Order]] $\leq$ on a set $S$, two elements $a, b \in A$ are *comparable* iff $a \leq b$ or $b \leq a$.
+Given an [[Ordering|Partial Ordering]] $\leq$ on a set $S$, two elements $a, b \in A$ are *comparable* iff $a \leq b$ or $b \leq a$.
 
 ## Explanation
 
@@ -11,8 +11,9 @@ Given an [[Order|Partial Order]] $\leq$ on a set $S$, two elements $a, b \in A$ 
 
 ## Links
 ### Dependencies
-- [[Partial Order]]
+- [[Partial Ordering]]
 ### Dependents
 - [[Linear Order]]
+- [[Linear Ordering]]
 
 ## Sources
