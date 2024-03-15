@@ -17,5 +17,5 @@ This article contains a list of all root articles.
 - [[Axiom of Power Set]]
 - [[Cardinality]]
 - [[Axiom of Union]]
-- [[Ordinal Numbers]]
 - [[Axiom of Pairing]]
+- [[Transitive Set]]

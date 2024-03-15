@@ -27,5 +27,7 @@ Alternatively, it is argued that 0 should be included to provide a convenient di
 - [[Cardinal Numbers]]
 - [[Countable]]
 - [[Finite]]
+- [[Usual Ordering of the Natural Numbers]]
+- [[Natural Numbers Are Transitive]]
 
 ## Sources

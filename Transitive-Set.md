@@ -1,0 +1,20 @@
+## Statement
+A set $T$ is *transitive* iff $a \in T \implies a \subset T$.
+
+Equivalently, if $a \in T$ and $b \in a$ then $b \in T$.
+
+## Explanation
+
+## Proof(s)
+
+## History
+
+## Applications
+
+## Links
+### Dependencies
+### Dependents
+- [[Ordinal Numbers]]
+- [[Natural Numbers Are Transitive]]
+
+## Sources

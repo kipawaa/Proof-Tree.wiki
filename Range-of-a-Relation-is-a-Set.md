@@ -19,12 +19,12 @@ Hence $\textnormal{ran}\\, R$ is a set, as wanted.
 
 ## Links
 ### Dependencies
-- [[Axiom of Union]]
-- [[Range of a Relation]]
-- [[Ordered Pair]]
 - [[Relation]]
 - [[Axiom of Extensionality]]
+- [[Range of a Relation]]
 - [[Axiom Schema of Comprehension]]
+- [[Ordered Pair]]
+- [[Axiom of Union]]
 ### Dependents
 
 ## Sources

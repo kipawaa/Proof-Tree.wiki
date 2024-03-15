@@ -16,10 +16,10 @@ This gives that $\kappa \leq \kappa + \lambda$, as wanted.
 
 ## Links
 ### Dependencies
-- [[Function]]
+- [[Ordering of Cardinal Numbers]]
 - [[Injective Function]]
 - [[Cardinal Numbers]]
-- [[Ordering of Cardinal Numbers]]
+- [[Function]]
 ### Dependents
 
 ## Sources

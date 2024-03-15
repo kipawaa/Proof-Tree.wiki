@@ -11,9 +11,9 @@ A set $(A, \leq)$ is a *well-ordered set* iff $\leq$ is a [[Linear Ordering]] of
 
 ## Links
 ### Dependencies
-- [[Least Element]]
-- [[Linear Ordering]]
 - [[Subset]]
+- [[Linear Ordering]]
+- [[Least Element]]
 ### Dependents
 
 ## Sources

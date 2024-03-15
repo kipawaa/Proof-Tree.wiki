@@ -11,13 +11,14 @@ An *partial ordering* on a set $A$ is a [[Relation]] that is [[Reflexive|Reflexi
 
 ## Links
 ### Dependencies
-- [[Reflexive Relation]]
 - [[Transitive Relation]]
+- [[Reflexive Relation]]
 - [[Relation]]
 ### Dependents
 - [[Comparable]]
 - [[Linear Ordering]]
 - [[Ordering of Cardinal Numbers]]
 - [[Ordered Set]]
+- [[Usual Ordering of the Natural Numbers]]
 
 ## Sources
