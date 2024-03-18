@@ -15,8 +15,8 @@ Again, by the [[Axiom of Extensionality]], this is true iff $x = x'$ and $y = y'
 
 ## Links
 ### Dependencies
-- [[Axiom of Extensionality]]
 - [[Ordered Pair]]
+- [[Axiom of Extensionality]]
 ### Dependents
 
 ## Sources

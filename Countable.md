@@ -14,9 +14,9 @@ The [[Cardinality]] of a countable set is the same as that of the [[Natural Numb
 
 ## Links
 ### Dependencies
-- [[Natural Numbers]]
-- [[Cardinality]]
 - [[Bijection]]
+- [[Cardinality]]
+- [[Natural Numbers]]
 ### Dependents
 - [[Integers are Countable]]
 

@@ -14,5 +14,6 @@ A [[Relation]] $R$ on a set $S$ is *asymmetric* iff $\forall a, b \in S, (a, b) 
 - [[Relation]]
 ### Dependents
 - [[Strict Ordering]]
+- [[Ordinals Are Closed Under Succession]]
 
 ## Sources

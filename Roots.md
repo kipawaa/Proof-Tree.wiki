@@ -3,6 +3,7 @@ Root articles are those with no dependencies, i.e. the foundations of modern mat
 This article contains a list of all root articles.
 
 ## Root Articles
+- [[Axiom of Regularity]]
 - [[Axiom of Existence]]
 - [[Empty Set]]
 - [[Group]]
@@ -11,6 +12,7 @@ This article contains a list of all root articles.
 - [[Least Element]]
 - [[Successor]]
 - [[Subset]]
+- [[No Set Contains Itself]]
 - [[Equal Cardinality]]
 - [[Intersection]]
 - [[Ordered Pair]]

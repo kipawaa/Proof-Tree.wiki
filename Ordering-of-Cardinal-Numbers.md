@@ -13,9 +13,9 @@ This induces a strict [[Ordering|Partial Ordering]] of the [[Cardinal Numbers]] 
 
 ## Links
 ### Dependencies
-- [[Injective Function]]
-- [[Partial Ordering]]
 - [[Cardinal Numbers]]
+- [[Partial Ordering]]
+- [[Injective Function]]
 ### Dependents
 - [[Addition of Cardinals is non Decreasing]]
 - [[Addition of Cardinals Preserves Ordering]]

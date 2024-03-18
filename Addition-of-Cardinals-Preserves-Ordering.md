@@ -25,10 +25,10 @@ Hence $\kappa_1 + \lambda_1 \leq \kappa_2 + \lambda_2$, as wanted.
 
 ## Links
 ### Dependencies
-- [[Disjoint Sets]]
 - [[function]]
-- [[Ordering of Cardinal Numbers]]
+- [[Disjoint Sets]]
 - [[Function]]
+- [[Ordering of Cardinal Numbers]]
 - [[Injective Function]]
 ### Dependents
 

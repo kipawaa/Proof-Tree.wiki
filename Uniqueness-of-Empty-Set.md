@@ -15,8 +15,8 @@ Notice that $A$ and $B$ possess the same elements, and hence by the [[Axiom of E
 
 ## Links
 ### Dependencies
-- [[Axiom of Extensionality]]
 - [[Axiom of Existence]]
+- [[Axiom of Extensionality]]
 ### Dependents
 
 ## Sources

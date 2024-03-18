@@ -15,8 +15,8 @@ Hence by [[Axiom of Extensionality]] $U = U'$, as wanted.
 
 ## Links
 ### Dependencies
-- [[Axiom of Extensionality]]
 - [[Axiom of Union]]
+- [[Axiom of Extensionality]]
 ### Dependents
 
 ## Sources

@@ -16,5 +16,6 @@ Equivalently, if $a \in T$ and $b \in a$ then $b \in T$.
 ### Dependents
 - [[Ordinal Numbers]]
 - [[Natural Numbers Are Transitive]]
+- [[Ordinals Are Closed Under Succession]]
 
 ## Sources

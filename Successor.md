@@ -13,5 +13,6 @@ The *successor* of a set $X$ is the set $S(X) = X \cup \\{X\\}$.
 ### Dependencies
 ### Dependents
 - [[Inductive Set]]
+- [[Ordinals Are Closed Under Succession]]
 
 ## Sources

@@ -16,5 +16,6 @@ A [[Relation]] $R$ is *transitive* in a set $A$ iff $(a, b) \in R, (b, c) \in R 
 - [[Equivalence Relation]]
 - [[Partial Ordering]]
 - [[Strict Ordering]]
+- [[Ordinals Are Closed Under Succession]]
 
 ## Sources

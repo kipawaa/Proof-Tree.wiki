@@ -14,5 +14,6 @@ If $(B, \leq)$ is an [[Ordered-Set]] then $B$ has a *least element* if $\exists 
 ### Dependents
 - [[Well Ordered Set]]
 - [[Determination of Initial Segments]]
+- [[Ordinals Are Closed Under Succession]]
 
 ## Sources
