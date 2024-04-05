@@ -14,5 +14,7 @@ A set $\alpha$ is an *ordinal number* iff $\alpha$ is [[Transitive|Transitive Se
 - [[Transitive Set]]
 ### Dependents
 - [[Ordinals Are Closed Under Succession]]
+- [[Omega Ordinal]]
+- [[Limit Ordinal]]
 
 ## Sources

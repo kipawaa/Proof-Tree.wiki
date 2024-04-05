@@ -15,5 +15,6 @@ The *cardinality* of a set $A$, denoted $\lvert A \rvert$, represents the number
 - [[Cardinal Numbers]]
 - [[Countable]]
 - [[Finite]]
+- [[Balanced Function]]
 
 ## Sources

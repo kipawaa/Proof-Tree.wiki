@@ -20,8 +20,8 @@ hence $m \subset n$, as wanted.
 ## Links
 ### Dependencies
 - [[Usual Ordering of the Natural Numbers]]
-- [[Transitive Set]]
 - [[Natural Numbers]]
+- [[Transitive Set]]
 ### Dependents
 
 ## Sources

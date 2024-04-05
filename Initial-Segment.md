@@ -11,8 +11,8 @@ An *initial segment* of a [[Linearly Ordered Set]] $(L, <)$ is a [[Subset]] $S \
 
 ## Links
 ### Dependencies
-- [[Linearly Ordered Set]]
 - [[Subset]]
+- [[Linearly Ordered Set]]
 ### Dependents
 - [[Determination of Initial Segments]]
 

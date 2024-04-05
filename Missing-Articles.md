@@ -4,4 +4,5 @@ The list below contains all such articles.
 
 ## List of Missing Articles
 - [[Cardinal Numbers]] links [[Real Numbers]]
+- [[Successor Ordinal]] links [[Ordinal Number]]
 - [[Ordinals Are Closed Under Succession]] links [[Linearly Ordered]]

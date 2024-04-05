@@ -19,5 +19,8 @@ Effectively, a function is a set of [Ordered Pairs|Ordered Pair] for which input
 - [[Surjective Function]]
 - [[Addition of Cardinals is non Decreasing]]
 - [[Addition of Cardinals Preserves Ordering]]
+- [[Balanced Function]]
+- [[Deutsch Function]]
+- [[Constant Function]]
 
 ## Sources
