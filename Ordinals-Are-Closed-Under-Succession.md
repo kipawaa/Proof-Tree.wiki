@@ -58,7 +58,7 @@ Let $x, y \in S(\alpha)$.
 
 Notice that if $x = y$ then they are clearly [[Comparable]].
 
-If $x \neq y$ and $x, y \in \alpha$ then $x$ and $y$ are comparable since elements of $\alpha$ are comparable because $\alpha$ is an [[Ordinal|Ordinal Numbers]] and hence [[Well-Ordered]] and hence [[Linearly Ordered]].\
+If $x \neq y$ and $x, y \in \alpha$ then $x$ and $y$ are comparable since elements of $\alpha$ are comparable because $\alpha$ is an [[Ordinal|Ordinal Numbers]] and hence [[Well-Ordered]] and hence [[Linearly Ordered|Linear Ordering]].\
 If $x \neq y$ and $x = \alpha$ then $y \in x$ and hence $x, y$ are [[Comparable]].\
 Hence elements of $S(\alpha)$ are comparable.
 
