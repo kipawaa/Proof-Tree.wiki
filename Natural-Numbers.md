@@ -1,6 +1,6 @@
 ## Statement
 ### Common Definition
-The *natural number* are defined to be the set $\mathbb{N} = \\{0, 1, 2, 3, \dots\\}$.
+The *natural numbers* are defined to be the set $\mathbb{N} = \\{0, 1, 2, 3, \dots\\}$.
 
 ### Set-Theoretic Definition
 The *natural numbers* are the elements of the set $\mathbb{N} = \\{x \in A \mid x \in I$ for every inductive set $I\\}$. 
