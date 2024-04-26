@@ -9,3 +9,6 @@ __pycache__
 # makefile
 makefile
 Makefile
+
+# MacOS
+.DS_Store
