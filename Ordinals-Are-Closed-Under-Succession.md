@@ -80,17 +80,17 @@ Hence $S(\alpha)$ is an [[Ordinal|Ordinal Numbers]], as wanted.
 
 ## Links
 ### Dependencies
-- [[No Set Contains Itself]]
-- [[Axiom of Regularity]]
-- [[Successor]]
 - [[Transitive Set]]
+- [[Axiom of Regularity]]
+- [[Least Element]]
 - [[Comparable]]
+- [[Linear Ordering]]
+- [[Transitive Relation]]
 - [[Well Ordered Set]]
+- [[No Set Contains Itself]]
 - [[Asymmetric Relation]]
 - [[Ordinal Numbers]]
-- [[Linearly Ordered]]
-- [[Transitive Relation]]
-- [[Least Element]]
+- [[Successor]]
 ### Dependents
 
 ## Sources

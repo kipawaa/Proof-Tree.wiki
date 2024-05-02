@@ -15,6 +15,8 @@ The rational numbers are given by the [[Equivalence Relation]] $(a, b) \sim (c, 
 
 ## Links
 ### Dependencies
+- [[Integers]]
+- [[Equivalence Relation]]
 ### Dependents
 
 ## Sources

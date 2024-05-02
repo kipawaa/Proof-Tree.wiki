@@ -16,5 +16,6 @@ An [[Ordering|Partial Ordering]] $\leq$ on a set $S$ is a *linear order* (someti
 ### Dependents
 - [[Well Ordered Set]]
 - [[Linearly Ordered Set]]
+- [[Ordinals Are Closed Under Succession]]
 
 ## Sources

@@ -30,5 +30,6 @@ Alternatively, it is argued that 0 should be included to provide a convenient di
 - [[Usual Ordering of the Natural Numbers]]
 - [[Natural Numbers Are Transitive]]
 - [[Omega Ordinal]]
+- [[Sequence]]
 
 ## Sources

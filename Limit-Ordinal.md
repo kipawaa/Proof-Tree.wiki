@@ -11,8 +11,8 @@ An [[Ordinal Number|Ordinal Numbers]] is a *limit ordinal* iff it is not a [[Suc
 
 ## Links
 ### Dependencies
-- [[Ordinal Numbers]]
 - [[Successor Ordinal]]
+- [[Ordinal Numbers]]
 ### Dependents
 
 ## Sources

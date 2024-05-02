@@ -19,9 +19,9 @@ hence $m \subset n$, as wanted.
 
 ## Links
 ### Dependencies
-- [[Usual Ordering of the Natural Numbers]]
 - [[Natural Numbers]]
 - [[Transitive Set]]
+- [[Usual Ordering of the Natural Numbers]]
 ### Dependents
 
 ## Sources

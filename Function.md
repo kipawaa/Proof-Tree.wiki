@@ -22,5 +22,8 @@ Effectively, a function is a set of [Ordered Pairs|Ordered Pair] for which input
 - [[Balanced Function]]
 - [[Deutsch Function]]
 - [[Constant Function]]
+- [[Limit of a Function]]
+- [[Sequence]]
+- [[Continuous Function]]
 
 ## Sources

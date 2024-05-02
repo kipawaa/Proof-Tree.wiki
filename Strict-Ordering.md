@@ -12,8 +12,8 @@ A *strict ordering* on a set $A$ is a [[Relation]] that is [[Asymmetric|Asymmetr
 ## Links
 ### Dependencies
 - [[Relation]]
-- [[Asymmetric Relation]]
 - [[Transitive Relation]]
+- [[Asymmetric Relation]]
 ### Dependents
 
 # Sources
