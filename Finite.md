@@ -11,8 +11,8 @@ A set $S$ is *finite* if $\exists n \in \mathbb{N}$ such that $\lvert n \rvert =
 
 ## Links
 ### Dependencies
-- [[Cardinality]]
 - [[Natural Numbers]]
+- [[Cardinality]]
 ### Dependents
 - [[Exponentiation of Cardinal Numbers]]
 

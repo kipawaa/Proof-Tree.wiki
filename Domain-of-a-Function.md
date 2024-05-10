@@ -17,6 +17,7 @@ The *domain* of a [[Function]] $R$ is defined as $\textnormal{dom}\\, R = \\{x \
 - [[Inverse Image of a Relation]]
 - [[Field of a Relation]]
 - [[Injective Function]]
+- [[Sequence]]
 
 ## Sources
 - Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

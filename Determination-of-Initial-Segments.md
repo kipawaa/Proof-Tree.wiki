@@ -35,8 +35,8 @@ Hence $S = \{x \in W \mid x < a\}$, as wanted.
 
 ## Links
 ### Dependencies
-- [[Initial Segment]]
 - [[Least Element]]
+- [[Initial Segment]]
 ### Dependents
 
 ## Sources

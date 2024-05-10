@@ -11,8 +11,8 @@ The [[Natural Numbers]] are [[Well-Ordered|Well-Ordered Set]] by membership, and
 
 ## Links
 ### Dependencies
-- [[Natural Numbers]]
 - [[Ordinal Numbers]]
+- [[Natural Numbers]]
 ### Dependents
 
 ## Sources

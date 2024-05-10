@@ -12,8 +12,8 @@ This means that a [[Relation]] is reflexive in a given set iff every element in 
 
 ## Links
 ### Dependencies
-- [[Relation]]
 - [[Ordered Pair]]
+- [[Relation]]
 ### Dependents
 - [[Equivalence Relation]]
 - [[Partial Ordering]]

@@ -13,8 +13,8 @@ This induces a strict [[Ordering|Partial Ordering]] of the [[Cardinal Numbers]] 
 
 ## Links
 ### Dependencies
-- [[Injective Function]]
 - [[Partial Ordering]]
+- [[Injective Function]]
 - [[Cardinal Numbers]]
 ### Dependents
 - [[Addition of Cardinals is non Decreasing]]

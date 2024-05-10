@@ -13,7 +13,6 @@ This article contains a list of all root articles.
 - [[Successor]]
 - [[Subset]]
 - [[No Set Contains Itself]]
-- [[Equal Cardinality]]
 - [[Intersection]]
 - [[Ordered Pair]]
 - [[Axiom of Power Set]]

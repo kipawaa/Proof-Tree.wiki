@@ -15,8 +15,8 @@ Hence by the [[Axiom of Extensionality]] we have that $B = B'$, as wanted.
 
 ## Links
 ### Dependencies
-- [[Axiom of Extensionality]]
 - [[Axiom Schema of Comprehension]]
+- [[Axiom of Extensionality]]
 ### Dependents
 
 ## Sources
