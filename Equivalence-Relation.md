@@ -13,9 +13,9 @@ These are the conditions we require for equality, and we want this preserved whe
 
 ## Links
 ### Dependencies
-- [[Reflexive Relation]]
 - [[Transitive Relation]]
 - [[Relation]]
+- [[Reflexive Relation]]
 - [[Symmetric Relation]]
 ### Dependents
 - [[Rational Numbers]]

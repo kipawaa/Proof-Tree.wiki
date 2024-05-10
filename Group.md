@@ -19,5 +19,6 @@ A *group* is a set $G$ with an operation $\cdot$ such that the following propert
 - [[Group Identity Is Unique]]
 - [[Order in a Group]]
 - [[Abelian Group]]
+- [[Group Cancellation]]
 
 ## Sources

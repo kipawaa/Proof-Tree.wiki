@@ -12,8 +12,8 @@ If $\kappa = \lvert A \rvert, \lambda = \lvert B \rvert$ are [[Finite]] [[Cardin
 ## Links
 ### Dependencies
 - [[Cardinal Numbers]]
-- [[Empty Set]]
 - [[Finite]]
+- [[Empty Set]]
 ### Dependents
 
 ## Sources

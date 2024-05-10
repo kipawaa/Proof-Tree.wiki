@@ -11,8 +11,8 @@ A [[Function]] $f$ is *continuous* iff its [[Limit|Limit of a Function]] is equa
 
 ## Links
 ### Dependencies
-- [[Function]]
 - [[Limit of a Function]]
+- [[Function]]
 ### Dependents
 
 ## Sources
