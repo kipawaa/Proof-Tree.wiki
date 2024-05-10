@@ -15,6 +15,6 @@ A *strict ordering* on a set $A$ is a [[Relation]] that is [[Asymmetric|Asymmetr
 - [[Transitive Relation]]
 - [[Asymmetric Relation]]
 ### Dependents
+- [[Strictly Ordered Set]]
 
 # Sources
-- [[Strictly Ordered Set]]
