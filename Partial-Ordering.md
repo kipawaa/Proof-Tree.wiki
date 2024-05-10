@@ -11,9 +11,9 @@ An *partial ordering* on a set $A$ is a [[Relation]] that is [[Reflexive|Reflexi
 
 ## Links
 ### Dependencies
-- [[Reflexive Relation]]
-- [[Transitive Relation]]
 - [[Relation]]
+- [[Transitive Relation]]
+- [[Reflexive Relation]]
 ### Dependents
 - [[Comparable]]
 - [[Linear Ordering]]

@@ -11,10 +11,10 @@ A *sequence* is a [[Function]] whose [[Domain|Domain of a Function]] is a [[Subs
 
 ## Links
 ### Dependencies
-- [[Natural Numbers]]
-- [[Subset]]
 - [[Domain of a Function]]
+- [[Natural Numbers]]
 - [[Function]]
+- [[Subset]]
 ### Dependents
 - [[Limit of a Sequence]]
 

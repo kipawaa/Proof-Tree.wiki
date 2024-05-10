@@ -11,8 +11,8 @@ The [[Natural Numbers]] are usually ordered by the [[Ordering|Partial Ordering]]
 
 ## Links
 ### Dependencies
-- [[Partial Ordering]]
 - [[Natural Numbers]]
+- [[Partial Ordering]]
 ### Dependents
 - [[Natural Numbers Are Transitive]]
 
