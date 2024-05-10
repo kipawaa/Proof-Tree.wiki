@@ -17,4 +17,4 @@ A *strict ordering* on a set $A$ is a [[Relation]] that is [[Asymmetric|Asymmetr
 ### Dependents
 - [[Strictly Ordered Set]]
 
-# Sources
+## Sources
