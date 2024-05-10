@@ -18,5 +18,6 @@ A *group* is a set $G$ with an operation $\cdot$ such that the following propert
 ### Dependents
 - [[Group Identity Is Unique]]
 - [[Order in a Group]]
+- [[Abelian Group]]
 
 ## Sources

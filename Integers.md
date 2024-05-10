@@ -15,8 +15,8 @@ The integers are given by the [[Equivalence Relation]] $(a, b) \sim (c, d)$ iff 
 
 ## Links
 ### Dependencies
-- [[Natural Numbers]]
 - [[Equivalence Relation]]
+- [[Natural Numbers]]
 ### Dependents
 - [[Integers are Countable]]
 - [[Rational Numbers]]
