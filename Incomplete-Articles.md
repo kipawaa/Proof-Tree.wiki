@@ -1,7 +1,5 @@
 # Incomplete Articles
 The following articles have incomplete sections:
-- [[Axiom of Regularity]]
-- [[Disjoint Sets]]
 - [[Well Ordered Set]]
 - [[Cardinal Numbers]]
 - [[Successor Ordinal]]
