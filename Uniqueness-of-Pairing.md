@@ -15,8 +15,8 @@ Hence by the [[Axiom of Extensionality]] $C = C'$, as wanted.
 
 ## Links
 ### Dependencies
-- [[Axiom of Pairing]]
 - [[Axiom of Extensionality]]
+- [[Axiom of Pairing]]
 ### Dependents
 
 ## Sources

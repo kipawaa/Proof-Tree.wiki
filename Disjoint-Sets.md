@@ -11,8 +11,8 @@ Sets $A$ and $B$ are *disjoint* iff their [[Intersection]] is the [[Empty Set]],
 
 ## Links
 ### Dependencies
-- [[Intersection]]
 - [[Empty Set]]
+- [[Intersection]]
 ### Dependents
 - [[Addition of Cardinals Preserves Ordering]]
 

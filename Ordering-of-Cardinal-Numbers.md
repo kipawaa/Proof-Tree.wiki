@@ -14,8 +14,8 @@ This induces a strict [[Ordering|Partial Ordering]] of the [[Cardinal Numbers]] 
 ## Links
 ### Dependencies
 - [[Partial Ordering]]
-- [[Injective Function]]
 - [[Cardinal Numbers]]
+- [[Injective Function]]
 ### Dependents
 - [[Addition of Cardinals is non Decreasing]]
 - [[Addition of Cardinals Preserves Ordering]]

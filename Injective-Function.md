@@ -12,8 +12,8 @@ This means that each element in the [[Domain|Domain of a Relation]] gets mapped 
 
 ## Links
 ### Dependencies
-- [[Range of a Relation]]
 - [[Domain of a Relation]]
+- [[Range of a Relation]]
 - [[Function]]
 ### Dependents
 - [[Bijection]]

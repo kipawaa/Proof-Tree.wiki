@@ -11,8 +11,8 @@ An [[Ordinal Number]] $\alpha$ is a *successor ordinal* iff there exists an ordi
 
 ## Links
 ### Dependencies
-- [[Ordinal Number]]
 - [[Successor]]
+- [[Ordinal Number]]
 ### Dependents
 - [[Limit Ordinal]]
 

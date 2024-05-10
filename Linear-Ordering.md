@@ -11,8 +11,8 @@ An [[Ordering|Partial Ordering]] $\leq$ on a set $S$ is a *linear order* (someti
 
 ## Links
 ### Dependencies
-- [[Comparable]]
 - [[Partial Ordering]]
+- [[Comparable]]
 ### Dependents
 - [[Well Ordered Set]]
 - [[Linearly Ordered Set]]
