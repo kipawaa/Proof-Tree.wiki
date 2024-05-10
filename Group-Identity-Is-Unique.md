@@ -7,10 +7,12 @@ There is only one element $e \in G$ satisfying $a \cdot e = e \cdot a = a, \fora
 ## Proof(s)
 Suppose there exist two identity elements, $e$ and $e'$.\
 Then
-\begin{align\*}
+
+$$\begin{align\*}
 e &= e \cdot e' & \text{since $e'$ is an identity}\\
 &= e' & \text{since $e$ is an identity}
-\end{align\*}
+\end{align\*}$$
+
 Hence $e = e'$, as wanted.
 
 ## History
