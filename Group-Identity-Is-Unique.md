@@ -5,7 +5,7 @@ The identity element $e$ of a [[Group]] $G$ is unique.
 There is only one element $e \in G$ satisfying $a \cdot e = e \cdot a = a, \forall a \in G$.
 
 ## Proof(s)
-Suppose there exist two identity elements, $e$ and $e'$.\\
+Suppose there exist two identity elements, $e$ and $e'$.\
 Then
 \begin{align\*}
 e &= e \cdot e' & \text{since $e'$ is an identity}\\
