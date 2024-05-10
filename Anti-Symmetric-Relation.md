@@ -15,3 +15,4 @@ A [[Relation]] $R$ on a set $S$ is *anti-symmetric* iff $\forall a, b \in S, (a,
 ### Dependents
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

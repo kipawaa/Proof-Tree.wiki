@@ -11,8 +11,8 @@ The *field* of a relation is the union of the [[Domain of a Relation]] and the [
 
 ## Links
 ### Dependencies
-- [[Domain of a Relation]]
 - [[Range of a Relation]]
+- [[Domain of a Relation]]
 ### Dependents
 
 ## Sources

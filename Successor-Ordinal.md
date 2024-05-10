@@ -11,9 +11,10 @@ An [[Ordinal Number]] $\alpha$ is a *successor ordinal* iff there exists an ordi
 
 ## Links
 ### Dependencies
-- [[Ordinal Number]]
 - [[Successor]]
+- [[Ordinal Number]]
 ### Dependents
 - [[Limit Ordinal]]
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

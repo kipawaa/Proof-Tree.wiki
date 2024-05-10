@@ -14,8 +14,8 @@ We typically take representatives of cardinality from the [[Natural Numbers]] fo
 ## Links
 ### Dependencies
 - [[Cardinality]]
-- [[Real Numbers]]
 - [[Natural Numbers]]
+- [[Real Numbers]]
 ### Dependents
 - [[Multiplication of Cardinal Numbers]]
 - [[Addition of Cardinal Numbers]]
@@ -26,3 +26,4 @@ We typically take representatives of cardinality from the [[Natural Numbers]] fo
 - [[Equality of Cardinal Numbers is Reflexive]]
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

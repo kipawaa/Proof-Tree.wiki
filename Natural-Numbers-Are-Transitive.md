@@ -19,9 +19,10 @@ hence $m \subset n$, as wanted.
 
 ## Links
 ### Dependencies
-- [[Usual Ordering of the Natural Numbers]]
-- [[Transitive Set]]
 - [[Natural Numbers]]
+- [[Transitive Set]]
+- [[Usual Ordering of the Natural Numbers]]
 ### Dependents
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

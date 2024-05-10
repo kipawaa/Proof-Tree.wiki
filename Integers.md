@@ -22,3 +22,4 @@ The integers are given by the [[Equivalence Relation]] $(a, b) \sim (c, d)$ iff 
 - [[Rational Numbers]]
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

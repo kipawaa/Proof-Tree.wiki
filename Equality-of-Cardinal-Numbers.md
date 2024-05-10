@@ -15,3 +15,4 @@ Two [[Cardinal Numbers]] $\lvert X \rvert$ and $\lvert Y \rvert$ are *equal*, if
 ### Dependents
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

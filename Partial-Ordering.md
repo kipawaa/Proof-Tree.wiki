@@ -11,9 +11,9 @@ An *partial ordering* on a set $A$ is a [[Relation]] that is [[Reflexive|Reflexi
 
 ## Links
 ### Dependencies
-- [[Relation]]
 - [[Transitive Relation]]
 - [[Reflexive Relation]]
+- [[Relation]]
 ### Dependents
 - [[Comparable]]
 - [[Linear Ordering]]
@@ -22,3 +22,4 @@ An *partial ordering* on a set $A$ is a [[Relation]] that is [[Reflexive|Reflexi
 - [[Usual Ordering of the Natural Numbers]]
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

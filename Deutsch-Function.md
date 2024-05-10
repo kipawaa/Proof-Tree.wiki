@@ -11,9 +11,9 @@ A [[Function]] $f : \\{0, 1\\}^n \to \\{0, 1\\}$ is a *Deutsch* function iff $f$
 
 ## Links
 ### Dependencies
-- [[Constant Function]]
 - [[Function]]
 - [[Balanced Function]]
+- [[Constant Function]]
 ### Dependents
 
 ## Sources

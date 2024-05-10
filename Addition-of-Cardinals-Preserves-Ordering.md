@@ -26,10 +26,11 @@ Hence $\kappa_1 + \lambda_1 \leq \kappa_2 + \lambda_2$, as wanted.
 ## Links
 ### Dependencies
 - [[Function]]
-- [[Ordering of Cardinal Numbers]]
 - [[Disjoint Sets]]
-- [[function]]
+- [[Ordering of Cardinal Numbers]]
 - [[Injective Function]]
+- [[function]]
 ### Dependents
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

@@ -19,12 +19,12 @@ Hence $\textnormal{dom}\\, R$ is a set, as wanted.
 
 ## Links
 ### Dependencies
-- [[Relation]]
-- [[Axiom Schema of Comprehension]]
-- [[Axiom of Union]]
-- [[Axiom of Extensionality]]
-- [[Ordered Pair]]
 - [[Domain of a Relation]]
+- [[Relation]]
+- [[Axiom of Union]]
+- [[Ordered Pair]]
+- [[Axiom of Extensionality]]
+- [[Axiom Schema of Comprehension]]
 ### Dependents
 
 ## Sources

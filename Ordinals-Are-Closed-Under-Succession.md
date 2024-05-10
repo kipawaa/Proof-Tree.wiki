@@ -81,16 +81,17 @@ Hence $S(\alpha)$ is an [[Ordinal|Ordinal Numbers]], as wanted.
 ## Links
 ### Dependencies
 - [[No Set Contains Itself]]
+- [[Successor]]
+- [[Well Ordered Set]]
+- [[Axiom of Regularity]]
 - [[Transitive Relation]]
 - [[Asymmetric Relation]]
-- [[Linear Ordering]]
 - [[Comparable]]
 - [[Ordinal Numbers]]
-- [[Successor]]
-- [[Transitive Set]]
-- [[Axiom of Regularity]]
 - [[Least Element]]
-- [[Well Ordered Set]]
+- [[Transitive Set]]
+- [[Linear Ordering]]
 ### Dependents
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096

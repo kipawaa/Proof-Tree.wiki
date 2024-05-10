@@ -13,12 +13,13 @@ These are the conditions we require for equality, and we want this preserved whe
 
 ## Links
 ### Dependencies
-- [[Relation]]
 - [[Symmetric Relation]]
 - [[Transitive Relation]]
 - [[Reflexive Relation]]
+- [[Relation]]
 ### Dependents
 - [[Rational Numbers]]
 - [[Integers]]
 
 ## Sources
+- Hrbacek, K., & Jech, T. (1999). Introduction to Set Theory, Revised and Expanded (3rd ed.). CRC Press. https://doi.org/10.1201/9781315274096
