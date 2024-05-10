@@ -5,7 +5,11 @@ The [[Integers]] are [[Countable]].
 
 ## Proof(s)
 Consider the function $f : \mathbb{N} \to \mathbb{Z}$ given by 
-    $$f(n) = \begin{cases} \frac{n}{2} & n \text{ even}\\ -\frac{n+1}{2} & n \text{ odd}\end{cases}.$$
+    
+$$f(n) = 
+\begin{cases} \frac{n}{2} & n \text{ even}\\
+ -\frac{n+1}{2} & n \text{ odd}
+\end{cases}.$$
 
 ### $f$ is Injective
 Suppose that $f(n) = f(m)$.\\
