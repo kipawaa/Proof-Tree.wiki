@@ -11,9 +11,9 @@ A *sequence* is a [[Function]] whose [[Domain|Domain of a Function]] is a [[Subs
 
 ## Links
 ### Dependencies
-- [[Domain of a Function]]
-- [[Subset]]
 - [[Natural Numbers]]
+- [[Subset]]
+- [[Domain of a Function]]
 - [[Function]]
 ### Dependents
 - [[Limit of a Sequence]]
