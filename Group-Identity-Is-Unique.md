@@ -9,8 +9,8 @@ Suppose there exist two identity elements, $e$ and $e'$.\
 Then
 
 $$\begin{align\*}
-e &= e \cdot e' & \text{since $e'$ is an identity}\\
-&= e' & \text{since $e$ is an identity}
+e &= e \cdot e' & \text{since $e'$ is a [[Group Identity]]}\\
+&= e' & \text{since $e$ is a [[Group Identity]]}
 \end{align\*}$$
 
 Hence $e = e'$, as wanted.
