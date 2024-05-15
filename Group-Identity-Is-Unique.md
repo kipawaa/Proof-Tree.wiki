@@ -1,11 +1,11 @@
 ## Statement
-The identity element $e$ of a [[Group]] $G$ is unique.
+The [[Identity|Group Identity]] element $e$ of a [[Group]] $G$ is unique.
 
 ## Explanation
 There is only one element $e \in G$ satisfying $a \cdot e = e \cdot a = a, \forall a \in G$.
 
 ## Proof(s)
-Suppose there exist two identity elements, $e$ and $e'$.\
+Suppose there exist two [[Group Identity]] elements, $e$ and $e'$.\
 Then
 
 $$\begin{align\*}
