@@ -13,7 +13,7 @@ $$
 \begin{align*}
 e &= e\\
 ab &= ab' & \text{since $b, b'$ are inverses of $a$}\\
-b &= b' & \text{cancelling $a$}
+b &= b' & \text{[[cancelling|Group-Cancellation]] $a$}
 \end{align*}$$
 
 as wanted.
