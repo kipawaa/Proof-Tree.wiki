@@ -15,7 +15,7 @@ $$\begin{align*}
 &= e & \text{by definition of inverse}
 \end{align*}$$
 
-Since [[Group Inverses are Unique]] we have that $(ab)^{-1} = b^{-1} a^{-1}$, as wanted.
+Since [[Group Inverse is Unique]] we have that $(ab)^{-1} = b^{-1} a^{-1}$, as wanted.
 
 ## History
 
